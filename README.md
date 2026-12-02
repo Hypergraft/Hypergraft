@@ -1,28 +1,11 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/553926ad-2f21-4c91-b11f-2f925b524fed" alt="kaomoji" width="180">
+<p align="left">
+  <img src="https://private-user-images.githubusercontent.com/340798097/726873933-3cb1e881-fcf6-45ac-bfc5-314efae13179.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYyMzEyMjEsIm5iZiI6MTc5NjIzMDkyMSwicGF0aCI6Ii8zNDA3OTgwOTcvNzI2ODczOTMzLTNjYjFlODgxLWZjZjYtNDVhYy1iZmM1LTMxNGVmYWUxMzE3OS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwMlQxNzAyMDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01YmE5NjFiNDQwZDBkNGU0MjZiNDkxNDUwZDkyMTM1MzczNjhlYzQxZjZiZjFkMTIzZjdmZDdkMWNiOTNiODlmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.EGqCBM9Jvn4H-mVNuXytobe1WoPM0UfceQd7W3Vaq-0" alt="hi" width="400";
+  <p align="center"
 </p>
-<br>
-
-<table align="center" border="0">
-  <tr>
-    <td align="center" width="400">
-      <img src="https://private-user-images.githubusercontent.com/340798097/670963373-cd3bf842-0505-4450-a36f-297a7c974b33.webp?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTE3NjcxMjEsIm5iZiI6MTc5MTc2NjgyMSwicGF0aCI6Ii8zNDA3OTgwOTcvNjcwOTYzMzczLWNkM2JmODQyLTA1MDUtNDQ1MC1hMzZmLTI5N2E3Yzk3NGIzMy53ZWJwP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTAxMiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEwMTJUMDEwMDIxWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YzNiZmU5NmYzN2Q1MzA2MTczNzBkNGU5MTQ2NTU4ZmY0Njg3ODJiY2RiZDViNzY0NzM4MmE1ZDVhODQ4M2IxMyZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGd2VicCJ9.Qf8eQAdp8mMl6iSY5M_apLfLCgv4L-0iT4q27mBPjJM" alt="Rocket bean" width="300">
-    </td>
-    <td align="left" width="400" valign="middle">
-    <h3>Wsp, call me death or whatever idc much abt names LOL</h3>
-      <p>
-        If you couldn't tell from my profile i love rocket, i yumeship with her ok and im nonsharing idgaf what anyone got 2 say abt that!!<br>       
-        I mainly use he/him pronouns but feel free to use she/it/neos/xenos whenever just no they.<br>       
-        I'm disabled (chronic knee pain) and i have multiple disorders, i'm also a system so pls be patient with me.<br>        
-        Don't be parasocial with me.<br> 
-        Read socials byi
-      </p>
-      <p>
-        <code>“If you tell the truth, you don't have to remember anything.”</code><br>
-      </p>
-      <p>
-        <a href="https://tortureblurr.atabook.org/">ata</a> &nbsp;&bull;&nbsp; 
+    <img src="https://private-user-images.githubusercontent.com/340798097/726885522-2d6a50af-e4eb-4b4b-a443-600dde6e8413.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYyMzE4NTcsIm5iZiI6MTc5NjIzMTU1NywicGF0aCI6Ii8zNDA3OTgwOTcvNzI2ODg1NTIyLTJkNmE1MGFmLWU0ZWItNGI0Yi1hNDQzLTYwMGRkZTZlODQxMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwMlQxNzEyMzdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZTU5ZDI5YmE2YjdmMzk0MTBmMGJjMDI4MDFmM2I2MmE3YjMwMGI2MTA5ZWU1MmQ2ZjFhYmVlNWMyZDk3NDM2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.Jhjhung8vJmDfOH3mAWNrwmWgOMR-hHBmEC-07-kZRQ" alt="hi" width="180">
+          <a href="https://tortureblurr.atabook.org/">ata</a> &nbsp;&bull;&nbsp; 
         <a href="https://guns.lol/Hypergraft">guns.lol</a> &nbsp;&bull;&nbsp; 
         <a href="https://erection.straw.page/">strawpage</a> &nbsp;&bull;&nbsp; 
         <a href="https://pronouns.cc/@Hypergraft">pronouns.cc</a> &nbsp;&bull;&nbsp; 
         <a href="https://toyhou.se/Carnibreaker">toyhouse</a>
+</p>
