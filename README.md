@@ -3,7 +3,7 @@
   <p align="center"
 </p>
     <img src="https://private-user-images.githubusercontent.com/340798097/726885522-2d6a50af-e4eb-4b4b-a443-600dde6e8413.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYyMzE4NTcsIm5iZiI6MTc5NjIzMTU1NywicGF0aCI6Ii8zNDA3OTgwOTcvNzI2ODg1NTIyLTJkNmE1MGFmLWU0ZWItNGI0Yi1hNDQzLTYwMGRkZTZlODQxMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwMlQxNzEyMzdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZTU5ZDI5YmE2YjdmMzk0MTBmMGJjMDI4MDFmM2I2MmE3YjMwMGI2MTA5ZWU1MmQ2ZjFhYmVlNWMyZDk3NDM2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.Jhjhung8vJmDfOH3mAWNrwmWgOMR-hHBmEC-07-kZRQ" alt="hi" width="180">
-          <a href="https://tortureblurr.atabook.org/">ata</a> &nbsp;&bull;&nbsp; 
+          <a href="https://hypergraft.atabook.org/">ata</a> &nbsp;&bull;&nbsp; 
         <a href="https://guns.lol/Hypergraft">guns.lol</a> &nbsp;&bull;&nbsp; 
         <a href="https://erection.straw.page/">strawpage</a> &nbsp;&bull;&nbsp; 
         <a href="https://pronouns.cc/@Hypergraft">pronouns.cc</a> &nbsp;&bull;&nbsp; 
